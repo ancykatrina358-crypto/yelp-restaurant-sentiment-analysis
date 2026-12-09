@@ -1,0 +1,201 @@
+review,sentiment_label,lexicon_score,lexicon_prediction,naive_bayes_prediction,naive_bayes_correct,textblob_correct
+Awesome selection of beer.,1,1.0,1,1,True,True
+"Not much flavor to them, and very poorly constructed.",0,-0.31,0,0,True,True
+"Worse of all, he humiliated his worker right in front of me..Bunch of horrible name callings.",0,-0.37142857142857144,0,0,True,True
+"Host staff were, for lack of a better word, BITCHES!",0,0.625,1,1,False,False
+Great brunch spot.,1,0.8,1,1,True,True
+"The service was great, even the manager came and helped with our table.",1,0.8,1,1,True,True
+"Of all the dishes, the salmon was the best, but all were great.",1,0.9,1,1,True,True
+"Service is quick and even ""to go"" orders are just like we like it!",1,0.41666666666666663,1,0,False,True
+I've never been more insulted or felt disrespected.,0,0.5,1,0,True,False
+Hard to judge whether these sides were good because we were grossed out by the melted styrofoam and didn't want to eat it for fear of getting sick.,0,-0.10198412698412701,0,0,True,True
+This is a good joint.,1,0.7,1,1,True,True
+I was seated immediately.,1,0.0,0,0,False,False
+What a great double cheeseburger!,1,0.4,1,1,True,True
+"The chipolte ranch dipping sause was tasteless, seemed thin and watered down with no heat.",0,-0.38518518518518513,0,0,True,True
+The place was not clean and the food oh so stale!,0,-0.4041666666666667,0,1,False,True
+Very disappointing!!!,0,-1.0,0,0,True,True
+"The decor is nice, and the piano music soundtrack is pleasant.",1,0.6666666666666667,1,1,True,True
+"Worst service to boot, but that is the least of their worries.",0,-0.65,0,0,True,True
+I found this place by accident and I could not be happier.,1,0.0,0,0,False,False
+My girlfriend's veal was very bad.,0,-0.9099999999999998,0,0,True,True
+"A couple of months later, I returned and had an amazing meal.",1,0.30000000000000004,1,1,True,True
+Once your food arrives it's meh.,0,0.0,0,1,False,True
+Food was really good and I got full petty fast.,1,0.4166666666666666,1,1,True,True
+But I definitely would not eat here again.,0,0.0,0,0,True,True
+It's a great place and I highly recommend it.,1,0.48000000000000004,1,1,True,True
+Service was good and the company was better!,1,0.6625,1,1,True,True
+Nicest Chinese restaurant I've been in a while.,1,0.0,0,1,True,False
+I miss it and wish they had one in Philadelphia!,1,0.0,0,1,True,False
+I came back today since they relocated and still not impressed.,0,-0.25,0,1,False,True
+This is a great restaurant at the Mandalay Bay.,1,0.8,1,1,True,True
+The manager was the worst.,0,-1.0,0,0,True,True
+"We had fantastic service, and were pleased by the atmosphere.",1,0.45,1,1,True,True
+You can't beat that.,1,0.0,0,0,False,False
+I want to first say our server was great and we had perfect service.,1,0.6833333333333332,1,1,True,True
+"This really is how Vegas fine dining used to be, right down to the menus handed to the ladies that have no prices listed.",1,0.1867063492063492,1,1,True,True
+A lady at the table next to us found a live green caterpillar In her salad.,0,-0.02121212121212122,0,0,True,True
+This place lacked style!!,0,0.0,0,0,True,True
+Waited 2 hours & never got either of our pizzas as many other around us who came in later did!,0,0.125,1,0,True,False
+"Despite how hard I rate businesses, its actually rare for me to give a 1 star.",0,0.004166666666666652,1,0,True,False
+"Hot dishes are not hot, cold dishes are close to room temp.I watched staff prepare food with BARE HANDS, no gloves.Everything is deep fried in oil.",0,-0.08499999999999999,0,0,True,True
+"Needless to say, we will never be back here again.",0,-0.25,0,0,True,True
+"Great food and service, huge portions and they give a military discount.",1,0.36666666666666664,1,1,True,True
+How awesome is that.,1,1.0,1,1,True,True
+Not my thing.,0,0.0,0,0,True,True
+We asked for the bill to leave without eating and they didn't bring that either.,0,0.0,0,0,True,True
+Favorite place in town for shawarrrrrrma!!!!!!,1,1.0,1,1,True,True
+It also took her forever to bring us the check when we asked for it.,0,0.0,0,0,True,True
+"If you want healthy authentic or ethic food, try this place.",1,0.5,1,1,True,True
+So they performed.,1,0.0,0,1,True,False
+I got home to see the driest damn wings ever!,0,0.0,0,0,True,True
+It was delicious!!!,1,1.0,1,1,True,True
+I wasn't really impressed with Strip Steak.,0,1.0,1,0,True,False
+I love the decor with the Chinese calligraphy wall paper.,1,0.25,1,1,True,True
+"I've had better, not only from dedicated boba tea spots, but even from Jenni Pho.",0,0.25,1,0,True,False
+I was so insulted.,0,0.0,0,0,True,True
+Definitely a turn off for me & i doubt I'll be back unless someone else is buying.,0,0.0,0,0,True,True
+Never had anything to complain about here.,1,0.0,0,0,False,False
+Never again will I be dining at this place!,0,0.0,0,0,True,True
+Food was below average.,0,-0.15,0,0,True,True
+What I really like there is the crepe station.,1,0.2,1,0,False,True
+The chips and sals a here is amazing!!!!!!!!!!!!!!!!!!!,1,1.0,1,1,True,True
+Our server was very nice and attentive as were the other serving staff.,1,0.35166666666666674,1,1,True,True
+The patio seating was very comfortable.,1,0.52,1,1,True,True
+The selection of food was not the best.,0,1.0,1,1,False,False
+I won't try going back there even if it's empty.,0,-0.05,0,0,True,True
+It really is impressive that the place hasn't closed down.,0,0.24814814814814815,1,0,True,False
+"Classy/warm atmosphere, fun and fresh appetizers, succulent steaks (Baseball steak!!!!!",1,0.607763671875,1,1,True,True
+Ample portions and good prices.,1,0.7,1,1,True,True
+2 times - Very Bad Customer Service !,0,-1.0,0,0,True,True
+I hate those things as much as cheap quality black olives.,0,-0.18888888888888888,0,0,True,True
+The buffet is small and all the food they offered was BLAND.,0,-0.20833333333333331,0,1,False,True
+The servers are not pleasant to deal with and they don't always honor Pizza Hut coupons.,0,-0.3666666666666667,0,1,False,True
+Food was great and so was the serivce!,1,1.0,1,1,True,True
+The classic Maine Lobster Roll was fantastic.,1,0.2833333333333333,1,1,True,True
+Great place fo take out or eat in.,1,0.8,1,1,True,True
+"Plus, it's only 8 bucks.",1,0.0,0,0,False,False
+"I know this is not like the other restaurants at all, something is very off here!",0,0.0625,1,0,True,False
+The only reason to eat here would be to fill up before a night of binge drinking just to get some carbs in your stomach.,0,0.0,0,0,True,True
+"Not a weekly haunt, but definitely a place to come back to every once in a while.",1,0.0,0,1,True,False
+Google mediocre and I imagine Smashburger will pop up.,0,-0.5,0,0,True,True
+"If you look for authentic Thai food, go else where.",0,0.5,1,0,True,False
+Great pork sandwich.,1,0.8,1,1,True,True
+"I have been here several times in the past, and the experience has always been great.",1,0.18333333333333335,1,1,True,True
+"Great place to eat, reminds me of the little mom and pop shops in the San Francisco Bay Area.",1,0.30625,1,1,True,True
+Some may say this buffet is pricey but I think you get what you pay for and this place you are getting quite a lot!,1,0.0,0,0,False,False
+I also decided not to send it back because our waitress looked like she was on the verge of having a heart attack.,0,0.0,0,0,True,True
+Waiter was a jerk.,0,0.0,0,0,True,True
+Not tasty and the texture was just nasty.,0,-1.0,0,0,True,True
+Tonight I had the Elk Filet special...and it sucked.,0,0.0,0,0,True,True
+"If it were possible to give them zero stars, they'd have it.",0,0.0,0,0,True,True
+We'd definitely go back here again.,1,0.0,0,0,False,False
+And service was super friendly.,1,0.35416666666666663,1,1,True,True
+Both great!,1,1.0,1,1,True,True
+"I started this review with two stars, but I'm editing it to give it only one.",0,0.0,0,0,True,True
+- They never brought a salad we asked for.,0,0.0,0,0,True,True
+This place receives stars for their APPETIZERS!!!,1,0.0,0,1,True,False
+"The staff is super nice and very quick even with the crazy crowds of the downtown juries, lawyers, and court staff.",1,0.19166666666666668,1,1,True,True
+The food wasn't good.,0,0.7,1,0,True,False
+We are so glad we found this place.,1,0.5,1,1,True,True
+Waited and waited and waited.,0,0.0,0,0,True,True
+"This place is pretty good, nice little vibe in the restaurant.",1,0.34062499999999996,1,1,True,True
+I'm super pissd.,0,0.3333333333333333,1,1,False,False
+Paying $7.85 for a hot dog and fries that looks like it came out of a kid's meal at the Wienerschnitzel is not my idea of a good meal.,0,0.475,1,0,True,False
+"Perfect for someone (me) who only likes beer ice cold, or in this case, even colder.",1,0.13333333333333333,1,1,True,True
+There was a warm feeling with the service and I felt like their guest for a special treat.,1,0.47857142857142854,1,0,False,True
+The sergeant pepper beef sandwich with auju sauce is an excellent sandwich as well.,1,1.0,1,1,True,True
+Ryan's Bar is definitely one Edinburgh establishment I won't be revisiting.,0,0.0,0,0,True,True
+The vanilla ice cream was creamy and smooth while the profiterole (choux) pastry was fresh enough.,1,0.2333333333333333,1,1,True,True
+"Furthermore, you can't even find hours of operation on the website!",0,0.0,0,1,False,True
+"This was my first crawfish experience, and it was delicious!",1,0.625,1,1,True,True
+The ambience is wonderful and there is music playing.,1,1.0,1,1,True,True
+This is a really fantastic Thai restaurant which is definitely worth a visit.,1,0.35,1,1,True,True
+We recently witnessed her poor quality of management towards other guests as well.,0,-0.17500000000000002,0,0,True,True
+"Not to mention the combination of pears, almonds and bacon is a big winner!",1,0.0,0,0,False,False
+Weird vibe from owners.,0,-0.5,0,1,False,True
+I've had better atmosphere.,0,0.5,1,1,False,False
+The atmosphere here is fun.,1,0.3,1,1,True,True
+The black eyed peas and sweet potatoes... UNREAL!,1,0.13541666666666669,1,1,True,True
+"I do love sushi, but I found Kabuki to be over-priced, over-hip and under-services.",0,0.5,1,0,True,False
+Food is way overpriced and portions are fucking small.,0,-0.25,0,0,True,True
+We've tried to like this place but after 10+ times I think we're done with them.,0,0.0,0,0,True,True
+The food is good.,1,0.7,1,1,True,True
+"i felt insulted and disrespected, how could you talk and judge another human being like that?",0,0.0,0,0,True,True
+The waitress and manager are so friendly.,1,0.375,1,1,True,True
+"The chicken I got was definitely reheated and was only ok, the wedges were cold and soggy.",0,-0.13999999999999999,0,0,True,True
+"The chips that came out were dripping with grease, and mostly not edible.",0,-0.25,0,0,True,True
+It was pretty gross!,0,0.125,1,0,True,False
+Kind of hard to mess up a steak but they did.,0,0.04444444444444443,1,0,True,False
+There is not a deal good enough that would drag me into that establishment again.,0,0.19999999999999998,1,0,True,False
+I just don't know how this place managed to served the blandest food I have ever eaten when they are preparing Indian cuisine.,0,0.0,0,1,False,True
+Appetite instantly gone.,0,0.0,0,1,False,True
+"Overall, I like there food and the service.",1,0.0,0,0,False,False
+This place deserves one star and 90% has to do with the food.,0,0.0,0,0,True,True
+"The descriptions said ""yum yum sauce"" and another said ""eel sauce"", yet another said ""spicy mayo""...well NONE of the rolls had sauces on them.",0,0.0,0,1,False,True
+Not good for the money.,0,-0.35,0,0,True,True
+First - the bathrooms at this location were dirty- Seat covers were not replenished & just plain yucky!!!,0,-0.25617559523809524,0,0,True,True
+And the beans and rice were mediocre at best.,0,0.25,1,0,True,False
+I think this restaurant suffers from not trying hard enough.,0,-0.2972222222222222,0,0,True,True
+Must have been an off night at this place.,0,0.0,0,1,False,True
+Food quality has been horrible.,0,-1.0,0,0,True,True
+This place is amazing!,1,0.7500000000000001,1,1,True,True
+Their daily specials are always a hit with my group.,1,0.0,0,1,True,False
+"As for the ""mains,"" also uninspired.",0,-0.5,0,1,False,True
+"Then our food came out, disappointment ensued.",0,-0.6,0,0,True,True
+Im in AZ all the time and now have my new spot.,1,0.13636363636363635,1,1,True,True
+I had to wait over 30 minutes to get my drink and longer to get 2 arepas.,0,0.0,0,0,True,True
+They brought a fresh batch of fries and I was thinking yay something warm but no!,0,0.525,1,0,True,False
+"They have a good selection of food including a massive meatloaf sandwich, a crispy chicken wrap, a delish tuna melt and some tasty burgers.",1,0.033333333333333326,1,1,True,True
+DELICIOUS!!,1,1.0,1,1,True,True
+My husband said she was very rude... did not even apologize for the bad food or anything.,0,-0.5449999999999999,0,0,True,True
+say bye bye to your tip lady!,0,0.0,0,0,True,True
+Pricing is a bit of a concern at Mellow Mushroom.,0,0.0,0,0,True,True
+Damn good steak.,1,0.7,1,1,True,True
+"Anyway, this FS restaurant has a wonderful breakfast/lunch.",1,1.0,1,1,True,True
+definitely will come back here again.,1,0.0,0,0,False,False
+The real disappointment was our waiter.,0,-0.8999999999999999,0,0,True,True
+Today is the second time I've been to their lunch buffet and it was pretty good.,1,0.31666666666666665,1,1,True,True
+"As for the service: I'm a fan, because it's quick and you're being served by some nice folks.",1,0.4666666666666667,1,0,False,True
+Probably not in a hurry to go back.,0,0.0,0,0,True,True
+What a mistake that was!,0,0.0,0,0,True,True
+"You get incredibly fresh fish, prepared with care.",1,0.3,1,1,True,True
+"Our waiter was very attentive, friendly, and informative.",1,0.4475,1,1,True,True
+"In the summer, you can dine in a charming outdoor patio - so very delightful.",1,0.85,1,1,True,True
+Went for lunch - service was slow.,0,-0.30000000000000004,0,0,True,True
+Everything on the menu is terrific and we were also thrilled that they made amazing accommodations for our vegetarian daughter.,1,0.4000000000000001,1,1,True,True
+"I don't each much pasta, but I love the homemade /hand made pastas and thin pizzas here.",1,0.09999999999999998,1,1,True,True
+Talk about great customer service of course we will be back.,1,0.4,1,0,False,True
+"Lobster Bisque, Bussell Sprouts, Risotto, Filet ALL needed salt and pepper..and of course there is none at the tables.",0,0.0,0,0,True,True
+The management is rude.,0,-0.3,0,0,True,True
+"Then, as if I hadn't wasted enough of my life there, they poured salt in the wound by drawing out the time it took to bring the check.",0,-0.1,0,0,True,True
+Not good by any stretch of the imagination.,0,-0.35,0,0,True,True
+"I had high hopes for this place since the burgers are cooked over a charcoal grill, but unfortunately the taste fell flat, way flat.",0,-0.0975,0,1,False,True
+Great time - family dinner on a Sunday night.,1,0.8,1,1,True,True
+The warm beer didn't help.,0,0.6,1,1,False,False
+"The best place in Vegas for breakfast (just check out a Sat, or Sun.",1,1.0,1,1,True,True
+Their monster chicken fried steak and eggs is my all time favorite.,1,-0.04999999999999999,0,1,True,False
+"Strike 2, who wants to be rushed.",0,0.2,1,0,True,False
+Shrimp- When I unwrapped it (I live only 1/2 a mile from Brushfire) it was literally ice cold.,0,-0.15454545454545454,0,0,True,True
+I checked out this place a couple years ago and was not impressed.,0,-0.5,0,1,False,True
+I love the fact that everything on their menu is worth it.,1,0.4,1,1,True,True
+You cant go wrong with any of the food here.,1,-0.5,0,1,True,False
+"The staff are now not as friendly, the wait times for being served are horrible, no one even says hi for the first 10 minutes.",0,-0.125,0,0,True,True
+We made the drive all the way from North Scottsdale... and I was not one bit disappointed!,1,-0.9375,0,0,False,False
+"I have been to very few places to eat that under no circumstances would I ever return to, and this tops the list.",0,-0.26,0,0,True,True
+I LOVED it!,1,0.875,1,1,True,True
+So flavorful and has just the perfect amount of heat.,1,1.0,1,1,True,True
+The owners are super friendly and the staff is courteous.,1,0.43611111111111106,1,1,True,True
+I would recommend saving room for this!,1,0.0,0,0,False,False
+Pretty good beer selection too.,1,0.475,1,1,True,True
+We were sat right on time and our server from the get go was FANTASTIC!,1,0.39285714285714285,1,1,True,True
+But I don't like it.,0,0.0,0,0,True,True
+The fries were great too.,1,0.8,1,1,True,True
+The sweet potato fries were very good and seasoned well.,1,0.5033333333333333,1,1,True,True
+The crêpe was delicate and thin and moist.,1,-0.35,0,1,True,False
+"One nice thing was that they added gratuity on the bill since our party was larger than 6 or 8, and they didn't expect more tip than that.",1,0.3666666666666667,1,0,False,True
+They also have the best cheese crisp in town.,1,0.625,1,1,True,True
+That's right....the red velvet cake.....ohhh this stuff is so good.,1,0.35,1,1,True,True
+We will not be coming back.,0,0.0,0,0,True,True
+Bacon is hella salty.,1,0.0,0,1,True,False
+"The food was very good and I enjoyed every mouthful, an enjoyable relaxed venue for couples small family groups etc.",1,0.415,1,1,True,True
